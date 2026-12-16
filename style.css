@@ -151,3 +151,8 @@ p{margin:0}
   .brand-txt strong{font-size:1.05rem}
   .brand-txt small{font-size:.82rem}
 }
+
+@media (max-width:420px){
+  .brand-txt strong{white-space:normal;font-size:.85rem;line-height:1.2}
+  .brand-txt small{display:none}
+}
